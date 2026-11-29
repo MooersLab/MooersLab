@@ -1,4 +1,4 @@
-![Version](https://img.shields.io/static/v1?label=mooerslab&message=0.7.5&color=brightcolor)
+![Version](https://img.shields.io/static/v1?label=mooerslab&message=0.7.6&color=brightcolor)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 # MooersLab
@@ -991,6 +991,7 @@ Progress tracking can support momentum and enthusiasm for writing tasks that can
 | 0.7.3    | Added a highlights subsection to the PyMOL section. Made clarifications to the voice computing section.     | 2024 September 28 |
 | 0.7.4    | Added further clarification to the voice computing section.                                                    | 2026 January 25 |
 | 0.7.5    | Minor edits.                                                                                                  | 2026 November 10 |
+| 0.7.6    | Added link to GNU Emacs 32 configuration.                                                                   | 2026 November 29 |
 
 ## Sources of funding
 
