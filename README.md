@@ -243,14 +243,15 @@ You probably just want to copy bits of configuration to integrate into your own 
 - [latex-emacs29 configuration](https://github.com/MooersLab/latex-emacs) A configuration file enhancing the use of LaTeX in GNU Emacs version 29.0.5. Includes org-mode configuration.
 - [latex-emacs28 configuration](https://github.com/MooersLab/latexemacs28) Similar to above but for GNU Emacs version 28.
 - [latex-emacs30 configuration](https://github.com/MooersLab/latexemacs30) Similar to above but for GNU Emacs version 30.
-- [scimax user.el](https://github.com/MooersLab/scimaxuserconfig) Scimax is the Emacs configuration that Dr. John Kitchin of Carniege-Mellon University is developing to support reproducible research by scientists with GNU Emacs. The *user.el* file for Scimax lets users add keybindings and packages. I added features from latex-emacs and config.org.
-- [config.org](https://github.com/MooersLab/configorg) My default GNU Emacs version 30 configuration file.
+- [latex-emacs32 configuration](https://github.com/MooersLab/emacs32-minimal-init) Similar to above but for GNU Emacs version 32. Includes LaTeX enhancements adopted from Org-mode. Has strong support for transcribing live dictation or audio files from DVRs. Loads 290 packages in 15 seconds. Almost all GUI features work in the terminal version.
+- [scimax user.el](https://github.com/MooersLab/scimaxuserconfig) Scimax is the Emacs configuration that Dr. John Kitchin of Carniege-Mellon University was developing to support reproducible research by scientists with GNU Emacs. The *user.el* file for Scimax lets users add keybindings and packages. I added features from latex-emacs and config.org. Dr. Kitchin has frozen Scimax development and ported it to VS Code. You can now enjoy Emacs (including Org-mode) in VS Code!
+- [config.org](https://github.com/MooersLab/configorg) My GNU Emacs version 30 configuration file as a literature programming document.
 
 ### Document templates and workflows in LaTeX and Org-mode
 
 Org-mode blends the best features of Markdown and LaTeX.
-Although you can use Org mode without knowing LaTeX, you don't have to give up any of your LaTeX skills and knowledge to use Org mode.
-You gain powerful tools for navigating the file, making major rearrangements of its subtrees, and interfacing with many other programs, such as Gnuplot, to generate data plots from tables.
+Although you can use Org mode without knowing LaTeX, you don't have to give up any of your LaTeX skills or knowledge to do so.
+You gain powerful tools for navigating the file, rearranging its subtrees, and interfacing with other programs, such as Gnuplot, to generate data plots from tables.
 Org-mode's table editor is reason enough to adopt its use because it makes assembling a table easy.
 For example, you can draft a table in Org mode, drop it into Copilot, and ask it to reformat it in LaTeX.
 
@@ -262,7 +263,7 @@ For example, you can draft a table in Org mode, drop it into Copilot, and ask it
 - [Full-featured annotated bibliography in org-mode](https://github.com/MooersLab/annotated-bibliography-org)
 
 ### LaTeX related
-See the section about LaTeX for more repositories.
+See the LaTeX section for more repositories.
 
 - [Slides about workflow in LaTeX](https://github.com/MooersLab/BerlinEmacsAugust2022) These were presented to the Berlin Emacs Meetup in August 2022. Regrettably, the talk was not recorded. It was a 90-minute presentation.
 - [snippets for latex-mode in Emacs](https://github.com/MooersLab/snippet-latex-mode) LaTeX code snippets for yasnippets.
