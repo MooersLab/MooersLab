@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-How is it work![Version](https://img.shields.io/static/v1?label=mooerslab&message=0.8.0&color=brightcolor)
-=======
-![Version](https://img.shields.io/static/v1?label=mooerslab&message=0.7.6&color=brightcolor)
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
+![Version](https://img.shields.io/static/v1?label=mooerslab&message=0.8.0&color=brightcolor)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 # MooersLab
@@ -22,12 +18,7 @@ How is it work![Version](https://img.shields.io/static/v1?label=mooerslab&messag
   + [Wilson plots](https://github.com/MooersLab#wilson-plots)
 - [Emacs](https://github.com/MooersLab#emacs-related)
   + [Talks about Emacs](https://github.com/MooersLab#my-talks-about-emacs)
-<<<<<<< HEAD
   + [Emacs packages from the lab](https://github.com/MooersLab#emacs-packages-from-the-lab)
-=======
-  + [elfeedorg](https://github.com/MooersLab#elfeedorg)
-  + [mooerslab-pdf-auto-tagger-el](https://github.com/MooersLab/mooerslab-pdf-auto-tagger-el)
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
 - [Experimental design](https://github.com/MooersLab#experimental-design)
 - [Grant writing](https://github.com/MooersLab#grant-writing)
 - [Jupyter and Colab](https://github.com/MooersLab#jupyter-and-colab-related)
@@ -297,13 +288,9 @@ Total mastery is impossible with >5000 packages.
 - [Popup menus of GNU Emacs core commands you want to master](https://github.com/MooersLab/emacs-learning-spiral-hydra)
 - [Configuration for Emacs30 to support structured editing](https://github.com/MooersLab/emacs30venturatreesitterconfig)
 - [Some simple hydras in Codeberg repo](https://codeberg.org/MooersLab/emacs-hydra-examples)
-<<<<<<< HEAD
 - [Quizzes about Emacs to improve recall of keybindings](https://github.com/MooersLab/qemacs) Ten minutes boosting your recall on a particular topic can save 10, 100, or 1000 hours of Google searches, especially if you are prone to getting side-tracked in the Google-verse.
 - [Emacs keybinding wallpaper](https://github.com/MooersLab/emacs-wallpaper-3) Desktop wallpaper with common Emacs keybindings.
 - [Emacs cheat sheet wallpaper](https://github.com/MooersLab/emacs-cheatsheet-wallpaper-org) Customizable Emacs cheat sheet over a background image, in LaTeX and Org-mode.
-=======
-- [Quizzes about Emacs to improve recall of keybindings](https://github.com/MooersLab/qemacs) Ten minutes boosting your recall on a particular topic can save 10, 100, or 1000 hours of Google searches, especially if you are prone to getting sidetracked in the Google-verse.
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
 
 ### Sample configurations
 
@@ -314,7 +301,6 @@ You probably just want to copy bits of configuration to integrate into your own 
 - [Compiling Emacs29 on Sequoia (macOS 15.01) with tree-sitter](https://github.com/MooersLab/compile-emacs-29/)
 - [Compiling Emacs30 on Ventura (macOS 13.2) with tree-sitter](https://github.com/MooersLab/emacs30macos13treesitter). This protocol compiles Emacs from source with tree-sitter support for structured code editing on macOS.
 - [Compiling Emacs30 on Ubuntu22.04 LTS with tree-sitter](https://github.com/MooersLab/emacs30ubuntu22) This protocol compiles Emacs with tree-sitter support on Ubuntu.
-<<<<<<< HEAD
 - [crafted-emacs user config](https://github.com/MooersLab/crafted-emacs-config) My user configuration file (config.el) for the crafted-emacs profile. I did install use-package and used it to install several packages. The base profile has the Doom theme, Vertico completion stack, and eglot. I added my org-agenda config and my favorite key bindings. I am currently *luvin* it.
 - [latex-emacs29 configuration](https://github.com/MooersLab/latex-emacs) A configuration file enhancing the use of LaTeX in Gnu Emacs version 29.0.5. Includes org-mode configuration.
 - [latex-emacs28 configuration](https://github.com/MooersLab/latexemacs28) Similar to above but for Gnu Emacs version 28.
@@ -323,15 +309,6 @@ You probably just want to copy bits of configuration to integrate into your own 
 - [config.org](https://github.com/MooersLab/configorg) My default GNU Emacs version 30 configuration file.
 - [Emacs 32 init file for writing research papers](https://github.com/MooersLab/emacs32-minimal-init) Built on minimal-emacs.d.
 - [Org-mode configuration for the DSW 2024 talk](https://github.com/MooersLab/dsw-2024-org-mode-init) Accompanies the November 2024 Oklahoma Data Science Workshop talk.
-=======
-- [crafted-emacs user config](https://github.com/MooersLab/crafted-emacs-config) My user configuration file (config.el) for the crafted-emacs profile. I installed use-package and used it to install several packages. The base profile has the Doom theme, Vertico completion stack, and eglot. I added my org-agenda config and my favorite key bindings. I am currently *luvin* it.
-- [latex-emacs29 configuration](https://github.com/MooersLab/latex-emacs) A configuration file enhancing the use of LaTeX in GNU Emacs version 29.0.5. Includes org-mode configuration.
-- [latex-emacs28 configuration](https://github.com/MooersLab/latexemacs28) Similar to above but for GNU Emacs version 28.
-- [latex-emacs30 configuration](https://github.com/MooersLab/latexemacs30) Similar to above but for GNU Emacs version 30.
-- [latex-emacs32 configuration](https://github.com/MooersLab/emacs32-minimal-init) Similar to above but for GNU Emacs version 32. Includes LaTeX enhancements adopted from Org-mode. Has strong support for transcribing live dictation or audio files from DVRs. Loads 290 packages in 15 seconds. Almost all GUI features work in the terminal version.
-- [scimax user.el](https://github.com/MooersLab/scimaxuserconfig) Scimax is the Emacs configuration that Dr. John Kitchin of Carniege-Mellon University was developing to support reproducible research by scientists with GNU Emacs. The *user.el* file for Scimax lets users add keybindings and packages. I added features from latex-emacs and config.org. Dr. Kitchin has frozen Scimax development and ported it to VS Code. You can now enjoy Emacs (including Org-mode) in VS Code!
-- [config.org](https://github.com/MooersLab/configorg) My GNU Emacs version 30 configuration file as a literature programming document.
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
 
 ### Document templates and workflows in LaTeX and Org-mode
 
@@ -380,8 +357,6 @@ As an advanced beginner, I find the pressure of assembling a talk an effective w
 ### Voice computing for Emacs
 - [Voice-In library for Emacs](https://github.com/MooersLab/emacs-voice-in)
 - [Voice-In library for org-mode](https://github.com/MooersLab/org-mode-voice-in)
-
-
 
 ## Jupyter and Colab related
 
@@ -582,7 +557,6 @@ The next step in markup   will probably still be the LyX editor, which offers a 
 - [Diary for 2024 in LaTeX](https://github.com/MooersLab/diary2024inLaTeX) Designed for use on Overleaf.com but can compile locally. Each day is a section. Each month is a chapter. Has an automatically generated index (most Markdown cannot generate indices). Very feature-rich and ready to use. Makes a great electronic scientific notebook because it is searchable and indexed. > A 1000-page document at the end of the year compiles to PDF in under a minute on Overleaf.
 - [snippets for latex-mode in Emacs](https://github.com/MooersLab/snippet-latex-mode) My LaTeX code snippets for yasnippets.
 - [The writer's creed](https://github.com/MooersLab/thewriterslaw) Guidelines for greater productivity as a writer.
-<<<<<<< HEAD
 - [bib2item3](https://github.com/MooersLab/bib2item3) Python script to convert bibtex.bib file to bibitems in `tex` file format. Bibitems are required by some publishers. They are a pain to create manually.
 - [LaTeX Voice In Plus library](https://github.com/MooersLab/latex-voice-in) Speech-to-text commands for inserting LaTeX markup.
 - [Book template in LaTeX](https://github.com/MooersLab/book-in-LaTeX)
@@ -592,9 +566,6 @@ The next step in markup   will probably still be the LyX editor, which offers a 
 - [acronymstex2yaml](https://github.com/MooersLab/acronymstex2yaml) Convert acronyms from the LaTeX glossaries format to YAML.
 - [bibtex-doi-doctor-py](https://github.com/MooersLab/bibtex-doi-doctor-py) Clean up a BibTeX library so that litdb can use its entries.
 - [relabel-pdfs](https://github.com/MooersLab/relabel-pdfs) Rename academic PDFs with metadata extracted from each PDF.
-=======
-- [bib2item3](https://github.com/MooersLab/bib2item3) Python script to convert bibtex.bib file to bibitems in `tex` file format. Bibitems are required by some publishers. They are a pain to create manually.                                                                                                                     - [LaTeX Voice In Plus library](https://github.com/MooersLab/latex-voice-in) Speech-to-text commands for inserting LaTeX markup.
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
 
 ## Literate Programming
 
@@ -622,14 +593,9 @@ Coming soon. Includes Structure-based Drug Design.
 
 ### Links
 - [pymolrc](https://github.com/MooersLab/pymolrc) My pymolrc file.
-<<<<<<< HEAD
 - [pymolsnips](https://github.com/MooersLab/pymolsnips) A large collection of PyMOL macro language (pml) code snippets. It contains a link to a webpage with extensive instructions on installing 19 text editors.
 - [pymolshortcuts](https://github.com/MooersLab/pymolshortcuts) A large collection of functions mapped to aliases or shortcuts. This collection of functions is very useful for non-coders.
 - [pymolshortcuts-manager](https://github.com/MooersLab/pymolshortcuts-manager) PyQt5 plugin for managing, searching, and running the PyMOL shortcuts inside PyMOL.
-=======
-- [pymolsnips](https://github.com/MooersLab/pymolsnips) A large collection of PyMOL macro language (pml) code snippets. It links to a webpage with extensive instructions on installing 19 text editors.
-- [pymolshortcuts](https://github.com/MooersLab/pymolshortcuts) A large collection of functions mapped to aliases or                                                                                         . This collection of functions is very useful for non-coders.
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
 - [EasyPyMOL](https://github.com/MooersLab/EasyPyMOL) Support for horizontal scripting in PyMOL.
 - [orgpymolpysnips](https://github.com/MooersLab/orgpymolpysnips) Support for generating computational narratives (literate programming plus interactive computing) in org-mode with PyMOL.
 - [rstudiopymolpysnips](https://github.com/MooersLab/rstudiopymolpysnips) Support for literate programming in RStudio with PyMOL.
@@ -1029,7 +995,6 @@ Nonetheless, this software is superior to Mac dictation software, which will onl
 - [Voice-In library for Emacs](https://github.com/MooersLab/emacs-voice-in)
 - [Voice-In library for org-mode](https://github.com/MooersLab/org-mode-voice-in)
 
-  
 
 #### Funding Agency related
 - [NIH grants](https://github.com/MooersLab/nih-grants-voice-in)
@@ -1051,14 +1016,8 @@ It may be a good bridge between Voice In Plus and Talon Voice.
 
 
 ### Whisper related
-<<<<<<< HEAD
 - [Bash function to transcribe audio files with whisper](https://github.com/MooersLab/bash-whisper-transcription)
 - [Transcribe digital voice recorder files in Emacs with whisper.el](https://github.com/MooersLab/whisper-dvr)
-
-=======
-- [Bash function to transcribe audio files with the Python version of Whisper](https://github.com/MooersLab/bash-whisper-transcription)
-- [Emacs package to read audio files directly off DVR during transcription](https://github.com/MooersLab/whisper-dvr)   
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
 
 ### Voice computing-related talks
 I have given three talks on this topic: two at the regional level and one at the international level.
@@ -1101,7 +1060,6 @@ It is analogous to a project-specific laboratory notebook.
 - [Writing log template in Org-mode](https://github.com/MooersLab/writingLogTemplateInOrg) Has all of the features of the LaTeX variant. Favored by many Emacs users. Org-mode is a powerful analog of Markdown that can interpret LaTeX code blocks. If you are a LaTeX user, you can view org-mode as LaTeX with extensions that ease table assembly, support time management via org-agenda, support knowledge management via org-roam, and support interactive computing. 
 - [Writing log template in typst](https://github.com/MooersLab/writing-log-typst) Typst is a new alternative to LaTeX. It is built on Rust and instantly compiles small documents like this writing log.
 - [Writing log template in reStructuredText](https://github.com/MooersLab/writing-log-rst) reStructuredText is used by programmers for documentation.
-<<<<<<< HEAD
 - [Writing log template in Markdown](https://github.com/MooersLab/writing-log-md) Markdown variant. Rendered to PDF by most good text editors.
 - [Writing log template in ODT](https://github.com/MooersLab/writing-log-odt) ODT can be read by Open Office, LibreOffice, and MS Word.
 - [Writing log template in DOCX for MS Word](https://github.com/MooersLab/writing-log-docx) MS Word variant--the least suitable format for this task, in my opinion.
@@ -1110,18 +1068,12 @@ It is analogous to a project-specific laboratory notebook.
 - [Modular writing project log with BibLaTeX in Typst](https://github.com/MooersLab/modular-writing-project-log-biblatex-typst)
 - [Writing log template in Org-mode for AI-assisted projects](https://github.com/MooersLab/writingLogTemplateInOrgAI)
 - [Programming log template in Org-mode](https://github.com/MooersLab/programmingLogInOrg)
-=======
-- [Writing log template in Markdown](https://github.com/MooersLab/writing-log-md) Markdown variant. Most good text editors render it to PDF.
-- [Writing log template in ODT](https://github.com/MooersLab/writing-log-odt) ODT can be read by OpenOffice, LibreOffice, and MS Word.
-- [Writing log template in DOCX for MS Word](https://github.com/MooersLab/writing-log-docx) MS Word variant—the least suitable format for this task, in my opinion.
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
 
 ### Progress tracking
 Progress tracking can support momentum and enthusiasm for writing tasks that cannot be completed in one sitting.
 
 - [Autogenerated GitHub-style calendar-based heatmap of time spent writing](https://github.com/MooersLab/writing-time-spent-heatmap)
 - [Track writing progress in 2024 and 2025](https://github.com/MooersLab/writing-progress-2024-25) Enables tracking effort on separate projects and generates plots of cumulative effort across projects in bar plots. Updating the records at the end of the day takes only several minutes. Required tracking start and stop times, 
-<<<<<<< HEAD
 - [TimeSpent](https://github.com/MooersLab/timeSpent) Hourly time tracking by project with Google Sheets. This is useful for making monthly time reports and learning how much various writing projects take. It requires updating every several hours throughout the day. Updating the record can be painful if you fall behind by a day or more. Only some people have the discipline to do time-tracking. If you cannot do it, you are "regressing towards the mean" as Sir Francis Galton would say.
 - [Writing contract template](https://github.com/MooersLab/writingContract) This contract is in Microsoft Word, Markdown, LaTeX, and org-mode. This accountability system works only if your partner is similarly committed to daily writing. I had a good run of four years with one person from out of state. I would consider doing this again.
 - [writing-habit](https://github.com/MooersLab/writing-habit) Track and compare planned versus actual academic writing effort.
@@ -1129,10 +1081,6 @@ Progress tracking can support momentum and enthusiasm for writing tasks that can
 - [Split-box heatmap of writing time](https://github.com/MooersLab/writing-time-splitbox-heatmap) Heatmap that sums effort across writing projects.
 - [Track writing progress in 2022](https://github.com/MooersLab/writingProgress2022)
 - [Track writing progress in 2023](https://github.com/MooersLab/writingProgess2023)
-=======
-- [TimeSpent](https://github.com/MooersLab/timeSpent) Hourly time tracking by project with Google Sheets. This is useful for creating monthly time reports and understanding how long various writing projects take. It requires updating every several hours throughout the day. Updating the record can be painful if you fall behind by a day or more. Only some people have the discipline to track their time. If you cannot do it, you are "regressing towards the mean," as Sir Francis Galton would say.
-- [Writing contract template](https://github.com/MooersLab/writingContract) This contract is in Microsoft Word, Markdown, LaTeX, and Org-mode. This accountability system works only if your partner is similarly committed to daily writing. I had a good run of four years with one person from out of state. I would consider doing this again.
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
 
 ![Here is an example](https://github.com/MooersLab/writing-time-spent-heatmap/blob/main/images/hmgj.png)
 
@@ -1154,13 +1102,10 @@ Tools for building a Luhmann-style zettelkasten with folgezettel addresses.
 |Version   | Changes                                                                                                     | Date             |
 |:---------|:------------------------------------------------------------------------------------------------------------|:-----------------|
 | 0.7.3    | Added a highlights subsection to the PyMOL section. Made clarifications to the voice computing section.     | 2024 September 28 |
-<<<<<<< HEAD
-| 0.8.0    | Added links to about 80 repositories that were missing from the index, including a new subsection of Emacs packages and a new Zettelkasten section. | 2026 December 20 |
-=======
 | 0.7.4    | Added further clarification to the voice computing section.                                                    | 2026 January 25 |
 | 0.7.5    | Minor edits.                                                                                                  | 2026 November 10 |
 | 0.7.6    | Added link to GNU Emacs 32 configuration.                                                                   | 2026 November 29 |
->>>>>>> db0ce8a6f3e96e9e23255a18e4e608116992af87
+| 0.8.0    | Added links to about 80 repositories that were missing from the index, including a new subsection of Emacs packages and a new Zettelkasten section. | 2026 December 20 |
 
 ## Sources of funding
 
