@@ -1,4 +1,4 @@
-How is it work![Version](https://img.shields.io/static/v1?label=mooerslab&message=0.7.3&color=brightcolor)
+How is it work![Version](https://img.shields.io/static/v1?label=mooerslab&message=0.8.0&color=brightcolor)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 # MooersLab
@@ -17,6 +17,7 @@ How is it work![Version](https://img.shields.io/static/v1?label=mooerslab&messag
   + [Wilson plots](https://github.com/MooersLab#wilson-plots)
 - [Emacs](https://github.com/MooersLab#emacs-related)
   + [Talks about Emacs](https://github.com/MooersLab#my-talks-about-emacs)
+  + [Emacs packages from the lab](https://github.com/MooersLab#emacs-packages-from-the-lab)
 - [Experimental design](https://github.com/MooersLab#experimental-design)
 - [Grant writing](https://github.com/MooersLab#grant-writing)
 - [Jupyter and Colab](https://github.com/MooersLab#jupyter-and-colab-related)
@@ -45,6 +46,8 @@ How is it work![Version](https://img.shields.io/static/v1?label=mooerslab&messag
 - [Voice computing](https://github.com/MooersLab#voice-computing)
   + [biological-crystallography-voice-in](https://github.com/MooersLab/biological-crystallography-voice-in)
 - [Videos of talks](https://github.com/MooersLab#videos-related-to-these-repositories)
+- [Zettelkasten and note-taking](https://github.com/MooersLab#zettelkasten-and-note-taking)
+- [Other talks and tutorials](https://github.com/MooersLab#other-talks-and-tutorials)
 
 ## Videos related to these repositories
 - [Snippets in Jupyter Notebooks](https://www.youtube.com/watch?v=LjJvhfJvla4), OKC Python Meetup, 10 May 2019.
@@ -125,10 +128,14 @@ Some people get stuck all too long in Vim or NeoVim, which are also great editor
 - [Bash functions for Schooner at OSCER](https://github.com/MooersLab/bashFunctions4oscer)
 - [Multiple file transfer](https://github.com/MooersLab/multipleFileTransfer)
 - [Function that counts lines of uncommented code](https://github.com/MooersLab/count-lines-of-code/tree/main)
+- [Link two directories to each other](https://github.com/MooersLab/link-dirs) Bash function that creates reciprocal symbolic links between two project directories.
+- [tmux-bashed](https://github.com/MooersLab/tmux-bashed) Rebuild your favorite tmux sessions with one command.
+- [tmux-rocks](https://github.com/MooersLab/tmux-rocks) Introduction to the terminal multiplexer tmux.
 
 ## Bayesian Data Analysis
 - [Bayesian Data Analysis (BDA) Speech-to-Text expansions of acronyms](https://github.com/MooersLab/bayesian-data-analysis-voice-in/blob/main/README.md)
 - [JointProb](https://github.com/MooersLab/jointprob1D) R Markdown and Jupyter notebooks for the Saturday JointProb study group active in 2022 and 2023.
+- [ArviZ voice-triggered snippets](https://github.com/MooersLab/arviz-voice-in) Voice In Plus snippets for the ArviZ library for plots in Bayesian data analysis.
 
 ## Blog
 - [Lab website with blog posts](https://mooerslab.github.io/year-archive/)
@@ -158,6 +165,7 @@ Tools to support protein and nucleic acid crystallization.
 
 - [aimless summary table extraction](https://github.com/MooersLab/aimless-summary-table-extraction)
 - [collection of SSRL-SMB bash functions](https://github.com/MooersLab/smb-bash-functions)
+- [mxhpc](https://github.com/MooersLab/mxhpc) Run the trial-and-error steps of macromolecular crystallography as SLURM jobs on a cluster.
 
 ### Wilson plots
 
@@ -189,6 +197,10 @@ Tools to support protein and nucleic acid crystallization.
 - [List of curve-fitting software](https://github.com/MooersLab/Curve-fitting-software) This list includes both proprietary and free software.
 
 
+## Curated lists
+- [Awesome lists of interest](https://github.com/MooersLab/awesome) Curated links to awesome lists on GitHub that cover topics of interest to the lab.
+
+
 ## Design of Experiments (DoE) [See Experimental Design below]
 
 
@@ -217,6 +229,56 @@ According to the [Lindy effect](https://www.sciencedirect.com/science/article/ab
 Exposure to elisp coding in Emacs leads some to pick up other languages in the Lisp family, including Clojure.
 This, in turn, leads them to understand programming more deeply.
 
+### Emacs packages from the lab
+
+These are Emacs Lisp packages that we wrote to support scientific writing and research.
+
+#### Writing in LaTeX
+- [latex-babel-el](https://github.com/MooersLab/latex-babel-el) Polyglot literate programming in LaTeX, in the spirit of Org Babel.
+- [latex-speed-commands-el](https://github.com/MooersLab/latex-speed-commands-el) Single-key speed commands of Org mode for LaTeX buffers.
+- [latex-structure](https://github.com/MooersLab/latex-structure) Org-style structure editing for LaTeX buffers (refile, indirect buffers, sparse trees, and list reshaping).
+- [latex-tempo](https://github.com/MooersLab/latex-tempo) Org-tempo style `<key TAB` templates for LaTeX buffers.
+- [latex-fold-subsection-el](https://github.com/MooersLab/latex-fold-subsection-el) Fold a LaTeX document by section and subsection, like a table of contents.
+- [latex-index-pulldown-el](https://github.com/MooersLab/latex-index-pulldown-el) A table-of-contents pulldown menu for LaTeX documents.
+- [latex-parser-skill-el](https://github.com/MooersLab/latex-parser-skill-el) Turn unstructured prose in a LaTeX buffer into a structured LaTeX fragment with the transcript-parser skill.
+- [beamer-section-fold](https://github.com/MooersLab/beamer-section-fold) Minor mode for folding Beamer presentations by section and subsection.
+- [beamer-slides-el](https://github.com/MooersLab/beamer-slides-el) Functions that speed up slide-by-slide assembly of Beamer talks.
+- [restore-latex-backslashes-el](https://github.com/MooersLab/restore-latex-backslashes-el) Put back the backslashes that other programs strip from LaTeX code.
+- [list-manager-el](https://github.com/MooersLab/list-manager-el) Convert lists between Org-mode, LaTeX, and other formats.
+- [read-chapter](https://github.com/MooersLab/read-chapter) Replace LaTeX and Org include filenames with chapter titles and rename the files on disk.
+- [extract-index-el](https://github.com/MooersLab/extract-index-el) Extract passages flagged by `\index` keys from LaTeX files.
+- [extract-list-el](https://github.com/MooersLab/extract-list-el) Gather the itemized lists from a set of LaTeX files.
+- [extract-word-el](https://github.com/MooersLab/extract-word-el) Find a word in a set of LaTeX files and retrieve its context.
+- [grammar-card-el](https://github.com/MooersLab/grammar-card-el) Grammarly-style suggestion cards for prose.
+- [expand-contractions-el](https://github.com/MooersLab/expand-contractions-el) Expand English contractions in prose.
+- [text-replacements-el](https://github.com/MooersLab/text-replacements-el) Fix the recurring mistakes of speech-to-text software.
+
+#### Bibliographies and PDFs
+- [mab-el](https://github.com/MooersLab/mab-el) Add entries to a modular annotated bibliography from ebib.
+- [bibtex-splitter-el](https://github.com/MooersLab/bibtex-splitter-el) Split a large BibTeX file into smaller chunks.
+- [export-select-bibtex-entries-el](https://github.com/MooersLab/export-select-bibtex-entries-el) Export only the BibTeX entries cited in a document from a large global library.
+- [sync-journals-bib](https://github.com/MooersLab/sync-journals-bib) Reconcile journal names in a BibTeX file with the org-ref abbreviation table.
+- [mooerslab-paper-auto-tagger-el](https://github.com/MooersLab/mooerslab-paper-auto-tagger-el) Generate and add tags to the PDFs of papers.
+- [mooerslab-pdf-auto-tagger-el](https://github.com/MooersLab/mooerslab-pdf-auto-tagger-el) Generate and add tags to the PDFs of books.
+
+#### Planning and time tracking
+- [org-projects](https://github.com/MooersLab/org-projects) Manage TODO items in project-specific Org log files.
+- [org-weekly-schedule](https://github.com/MooersLab/org-weekly-schedule) Build weekly time-block schedule tables in Org mode.
+- [writing-schedule](https://github.com/MooersLab/writing-schedule) Turn a weekly writing-block table into Org agenda entries.
+- [writing-habit-el](https://github.com/MooersLab/writing-habit-el) Track planned versus actual writing effort without leaving Emacs.
+- [time-tracker-el](https://github.com/MooersLab/time-tracker-el) Load time-tracking events into a SQLite database from inside Emacs.
+
+#### Utilities
+- [mooerslab-functions-el](https://github.com/MooersLab/mooerslab-functions-el) Library of custom functions that tailor Emacs to scientific writing.
+- [init-doctor-el](https://github.com/MooersLab/init-doctor-el) Examine an Emacs configuration and report what is wrong with it.
+- [emacsclient-custom-frames](https://github.com/MooersLab/emacsclient-custom-frames) Make emacsclient frames distinguishable when working on several projects.
+- [markdown-chat-to-org-mode](https://github.com/MooersLab/markdown-chat-to-org-mode) Convert chatbot output in Markdown to Org mode.
+- [whisper-dvr](https://github.com/MooersLab/whisper-dvr) Transcribe audio files from a digital voice recorder with whisper.el.
+- [mac-say-tts-el](https://github.com/MooersLab/mac-say-tts-el) Text-to-speech in Emacs with the macOS `say` command.
+- [unmount-el](https://github.com/MooersLab/unmount-el) List, eject, and unmount external drives on a Mac.
+- [bandi-coot-el](https://github.com/MooersLab/bandi-coot-el) Drive the model-building program Bandicoot (a fork of Coot 0.9) from Emacs.
+- [elfeedorg](https://github.com/MooersLab/elfeedorg) My elfeed.org file of RSS feeds for the current contents of journals.
+
 ### Tools to support the mastery of Emacs
 
 Mastery is in the eye of the beholder.
@@ -226,6 +288,8 @@ Total mastery is impossible with >5000 packages.
 - [Configuration for Emacs30 to support structured editing](https://github.com/MooersLab/emacs30venturatreesitterconfig)
 - [Some simple hydras in Codeberg repo](https://codeberg.org/MooersLab/emacs-hydra-examples)
 - [Quizzes about Emacs to improve recall of keybindings](https://github.com/MooersLab/qemacs) Ten minutes boosting your recall on a particular topic can save 10, 100, or 1000 hours of Google searches, especially if you are prone to getting side-tracked in the Google-verse.
+- [Emacs keybinding wallpaper](https://github.com/MooersLab/emacs-wallpaper-3) Desktop wallpaper with common Emacs keybindings.
+- [Emacs cheat sheet wallpaper](https://github.com/MooersLab/emacs-cheatsheet-wallpaper-org) Customizable Emacs cheat sheet over a background image, in LaTeX and Org-mode.
 
 ### Sample configurations
 
@@ -242,6 +306,8 @@ You probably just want to copy bits of configuration to integrate into your own 
 - [latex-emacs30 configuration](https://github.com/MooersLab/latexemacs30) Similar to above but for Gnu Emacs version 30.
 - [scimax user.el](https://github.com/MooersLab/scimaxuserconfig) Scimax is the Emacs configuration that Dr. John Kitchin of Carniege-Mellon University is developing to support reproducible research by scientists with Gnu Emacs. The *user.el* file for Scimax enables Scimax users to add keybindings and packages. I added features from latex-emacs and config.org.
 - [config.org](https://github.com/MooersLab/configorg) My default GNU Emacs version 30 configuration file.
+- [Emacs 32 init file for writing research papers](https://github.com/MooersLab/emacs32-minimal-init) Built on minimal-emacs.d.
+- [Org-mode configuration for the DSW 2024 talk](https://github.com/MooersLab/dsw-2024-org-mode-init) Accompanies the November 2024 Oklahoma Data Science Workshop talk.
 
 ### Document templates and workflows in LaTeX and Org-mode
 
@@ -257,6 +323,12 @@ For example, you can draft a table in org-mode, drop it into co-pilot, and ask i
 - [Org-mode manuscript template](https://github.com/MooersLab/manuscriptInOrg) The manuscript will be exported to PDF after being run through LaTeX. This is for the first submission. This is for the lovers of org-mode. The export from org to PDF is fast and painless in Emacs.
 - [Basic modular annotated bibliography in org-mode](https://github.com/MooersLab/barebones-modulated-annotated-bibliography-orgmode)
 - [Full-featured annotated bibliography in org-mode](https://github.com/MooersLab/annotated-bibliography-org)
+- [Enhanced book template in Org-mode](https://github.com/MooersLab/book-org-mode-plus) Uses the svmono class.
+- [Modular annotated bibliography with BibTeX in Org-mode](https://github.com/MooersLab/modular-annotated-bibliography-bibtex-org-mode)
+- [Modular annotated bibliography with BibLaTeX in Org-mode](https://github.com/MooersLab/modular-annotated-bibliography-biblatex-org-mode) Work in progress.
+- [Writing log template in Org-mode for AI-assisted projects](https://github.com/MooersLab/writingLogTemplateInOrgAI)
+- [Programming log template in Org-mode](https://github.com/MooersLab/programmingLogInOrg) Records the decisions and progress behind programming projects that span many sessions.
+- [NIH grant application in Org-mode](https://github.com/MooersLab/nih-grant-orgmode) Prepares the documents that NIH applicants upload to ASSIST.
 
 ### LaTeX related
 See the section about LaTeX for more repositories.
@@ -372,6 +444,7 @@ The small size of DSD experiments opens up the possibility of replicating them t
 ## Grant writing
 - [Voice Commands for NIH grants](https://github.com/MooersLab/nih-grants-voice-in)
 - [Voice commands for NSF grants](https://github.com/MooersLab/nsf-grants-voice-in)
+- [NIH grant application in Org-mode](https://github.com/MooersLab/nih-grant-orgmode) Prepares the documents that NIH applicants upload to ASSIST.
 
 
 ## LaTeX related
@@ -487,6 +560,13 @@ The next step in markup systems will probably still be the LyX editor, which off
 - [The writer's creed](https://github.com/MooersLab/thewriterslaw) Guidelines for greater productivity as a writer.
 - [bib2item3](https://github.com/MooersLab/bib2item3) Python script to convert bibtex.bib file to bibitems in `tex` file format. Bibitems are required by some publishers. They are a pain to create manually.
 - [LaTeX Voice In Plus library](https://github.com/MooersLab/latex-voice-in) Speech-to-text commands for inserting LaTeX markup.
+- [Book template in LaTeX](https://github.com/MooersLab/book-in-LaTeX)
+- [Cover letter template in LaTeX](https://github.com/MooersLab/cover-letter-template-in-latex) Letter to a journal editor with department letterhead.
+- [Diary for 2023 in LaTeX](https://github.com/MooersLab/diary2023inLaTeX)
+- Diaries for later years in LaTeX: [2025](https://github.com/MooersLab/diary2025inLaTeX), [2026](https://github.com/MooersLab/diary2026inLaTeX), [2027](https://github.com/MooersLab/diary2027inLaTeX), [2028](https://github.com/MooersLab/diary2028inLaTeX), [2029](https://github.com/MooersLab/diary2029inLaTeX), and [2030](https://github.com/MooersLab/diary2030inLaTeX).
+- [acronymstex2yaml](https://github.com/MooersLab/acronymstex2yaml) Convert acronyms from the LaTeX glossaries format to YAML.
+- [bibtex-doi-doctor-py](https://github.com/MooersLab/bibtex-doi-doctor-py) Clean up a BibTeX library so that litdb can use its entries.
+- [relabel-pdfs](https://github.com/MooersLab/relabel-pdfs) Rename academic PDFs with metadata extracted from each PDF.
 
 ## Literate Programming
 
@@ -497,6 +577,9 @@ See the sections on Org-mode and Jupyter and Colab.
 
 ## Molecular Graphics Related
 [Collection of links for a 15-hour course on Molecular Graphics](https://mooerslab.github.io/MolecularGraphicsLinks/index.html)
+
+- [bandicoot-ai](https://github.com/MooersLab/bandicoot-ai) AI chatbot and agent panels for Bandicoot, the macOS and Linux fork of Coot 0.9.
+- [bandi-coot-el](https://github.com/MooersLab/bandi-coot-el) Drive Bandicoot from Emacs.
 
 ## Molecular Simulation
 
@@ -516,6 +599,7 @@ Coming soon. Includes Structure-based Drug Design.
 - [pymolrc](https://github.com/MooersLab/pymolrc) My pymolrc file.
 - [pymolsnips](https://github.com/MooersLab/pymolsnips) A large collection of PyMOL macro language (pml) code snippets. It contains a link to a webpage with extensive instructions on installing 19 text editors.
 - [pymolshortcuts](https://github.com/MooersLab/pymolshortcuts) A large collection of functions mapped to aliases or shortcuts. This collection of functions is very useful for non-coders.
+- [pymolshortcuts-manager](https://github.com/MooersLab/pymolshortcuts-manager) PyQt5 plugin for managing, searching, and running the PyMOL shortcuts inside PyMOL.
 - [EasyPyMOL](https://github.com/MooersLab/EasyPyMOL) Support for horizontal scripting in PyMOL.
 - [orgpymolpysnips](https://github.com/MooersLab/orgpymolpysnips) Support for generating computational narratives (literate programming plus interactive computing) in org-mode with PyMOL.
 - [rstudiopymolpysnips](https://github.com/MooersLab/rstudiopymolpysnips) Support for literate programming in Rstuido with PyMOL.
@@ -549,10 +633,17 @@ See the sections on PyMOL, CCTBX, and Jupyter and Colab. Python is in many repos
 Talks at the SSRL/LCLS Users Meeting:
 - [2024 Workshop talk: Tools to Ease the Use of PyMOL](https://github.com/MooersLab/user-meeting-workshop-2024)
 
+## Other talks and tutorials
+- [IUCr 2026 talk: Teaching computational crystallography](https://github.com/MooersLab/iucr2026-teaching-computational-crystallography) Slides for microsymposium MS-116 at the XXVII IUCr Congress.
+- [Software Fayre 2026 tutorial](https://github.com/MooersLab/SoftwareFayre2026) 45-minute tutorial about the PyMOL Shortcuts Manager.
+- [Tutorial on making a video of a slideshow in OBS](https://github.com/MooersLab/obs-slideshow-tutorial)
+
 ## Time management
 - [Gantt chart](https://github.com/MooersLab/gantt-chart-py) Support mutliple project management.
 - [TimeBlocks](https://github.com/MooersLab/time-blocks) Form for daily scheduling with time blocks.
 - [TimeSpent](https://github.com/MooersLab/timeSpent) Time tracking by project with Google Sheets.
+- [effort-summarize](https://github.com/MooersLab/effort-summarize) Command-line summaries of a SQLite time-tracking database as Org and LaTeX tables.
+- [Writing project Gantt chart](https://github.com/MooersLab/writing-project-gantt-chart-py) Gantt charts for planning writing projects.
 
 ## Supercomputing related
 High-performance computing (HPC), cluster computing, and cloud computing.
@@ -563,6 +654,7 @@ High-performance computing (HPC), cluster computing, and cloud computing.
 - [Vim configuration file for the schooner supercomputer at OU-Norman](https://github.com/MooersLab/vimrc4oscer)
 - [Vim configuration file for SSRL SMB cluster](https://github.com/MooersLab/vimrc4ssrl)
 - [Tutorial for biologists on using the supercomputer at OU-Norman](https://github.com/MooersLab/oscer-supercomputer-tutorial)
+- [mxhpc](https://github.com/MooersLab/mxhpc) Run macromolecular crystallography jobs with SLURM.
 
 ## Vim (and Neovim)
 - [Vim configuration file](https://github.com/MooersLab/vimrc) Current `.vimrc` file for Mac OSX 10.15
@@ -853,6 +945,7 @@ Nonetheless, this software is superior to Mac dictation software, which will onl
 - [Artificial intelligence (AI)](https://github.com/MooersLab/artificial-intelligence-voice-in)
 - [Software Development](https://github.com/MooersLab/software-development-voice-in)
 - [Markdown in Jupyter notebooks](https://github.com/MooersLab/markdown-jupyter-voice-in/tree/main)
+- [ArviZ](https://github.com/MooersLab/arviz-voice-in)
 
 #### Emacs related
 - [Voice-In library for emacs](https://github.com/MooersLab/emacs-voice-in)
@@ -881,6 +974,7 @@ It may be a good bridge between Voice In Plus and Talon Voice.
 
 ### Whisper related
 - [Bash function to transcribe audio files with whisper](https://github.com/MooersLab/bash-whisper-transcription)
+- [Transcribe digital voice recorder files in Emacs with whisper.el](https://github.com/MooersLab/whisper-dvr)
 
 
 ### Voice computing-related talks
@@ -914,6 +1008,9 @@ It is analogous to a project-specific laboratory notebook.
 - [bib2item3](https://github.com/MooersLab/bib2item3) Python script to convert bibtex.bib file to bibitems in the tex file format. Bibitems are required by some publishers. They are tedious to create manually.
 - [Emacsconf 2022 talk about GhostText on YouTube, December 2022](https://www.youtube.com/watch?v=2NPUDYAOgW0&t=3s) Includes a demonstration of using Emacs to edit a document stored in Overleaf.
 - [LaTeX Voice In Plus library of speech-to-text commands](https://github.com/MooersLab/latex-voice-in)
+- [Create a new writing project](https://github.com/MooersLab/create-new-writing-project) Make a project folder populated with template files.
+- [setup-manuscript](https://github.com/MooersLab/setup-manuscript) Script that creates the common subfolders for a manuscript project.
+- [Modular annotated bibliography in R Markdown](https://github.com/MooersLab/modular-annotated-bibliography-bibtex-rmarkdown)
 
 ### Writing log for planning manuscripts
 
@@ -924,6 +1021,11 @@ It is analogous to a project-specific laboratory notebook.
 - [Writing log template in Markdown](https://github.com/MooersLab/writing-log-md) Markdown variant. Rendered to PDF by most good text editors.
 - [Writing log template in ODT](https://github.com/MooersLab/writing-log-odt) ODT can be read by Open Office, LibreOffice, and MS Word.
 - [Writing log template in DOCX for MS Word](https://github.com/MooersLab/writing-log-docx) MS Word variant--the least suitable format for this task, in my opinion.
+- [Modular writing project log with BibTeX in Org-mode](https://github.com/MooersLab/modular-writing-project-log-bibtex-org-mode)
+- [Modular writing project log with BibLaTeX in Org-mode](https://github.com/MooersLab/modular-writing-project-log-org-mode-biblatex)
+- [Modular writing project log with BibLaTeX in Typst](https://github.com/MooersLab/modular-writing-project-log-biblatex-typst)
+- [Writing log template in Org-mode for AI-assisted projects](https://github.com/MooersLab/writingLogTemplateInOrgAI)
+- [Programming log template in Org-mode](https://github.com/MooersLab/programmingLogInOrg)
 
 ### Progress tracking
 Progress tracking can support momentum and enthusiasm for writing tasks that cannot be completed in one sitting.
@@ -932,8 +1034,25 @@ Progress tracking can support momentum and enthusiasm for writing tasks that can
 - [Track writing progress in 2024 and 2025](https://github.com/MooersLab/writing-progress-2024-25) Enables tracking effort on separate projects and generates plots of cumulative effort across projects in bar plots. Updating the records at the end of the day takes only several minutes. Required tracking start and stop times, 
 - [TimeSpent](https://github.com/MooersLab/timeSpent) Hourly time tracking by project with Google Sheets. This is useful for making monthly time reports and learning how much various writing projects take. It requires updating every several hours throughout the day. Updating the record can be painful if you fall behind by a day or more. Only some people have the discipline to do time-tracking. If you cannot do it, you are "regressing towards the mean" as Sir Francis Galton would say.
 - [Writing contract template](https://github.com/MooersLab/writingContract) This contract is in Microsoft Word, Markdown, LaTeX, and org-mode. This accountability system works only if your partner is similarly committed to daily writing. I had a good run of four years with one person from out of state. I would consider doing this again.
+- [writing-habit](https://github.com/MooersLab/writing-habit) Track and compare planned versus actual academic writing effort.
+- [writing-habit-el](https://github.com/MooersLab/writing-habit-el) The Emacs version of writing-habit.
+- [Split-box heatmap of writing time](https://github.com/MooersLab/writing-time-splitbox-heatmap) Heatmap that sums effort across writing projects.
+- [Track writing progress in 2022](https://github.com/MooersLab/writingProgress2022)
+- [Track writing progress in 2023](https://github.com/MooersLab/writingProgess2023)
 
 ![Here is an example](https://github.com/MooersLab/writing-time-spent-heatmap/blob/main/images/hmgj.png)
+
+
+## Zettelkasten and note-taking
+Tools for building a Luhmann-style zettelkasten with folgezettel addresses.
+
+- [autoslip-roam](https://github.com/MooersLab/autoslip-roam) Automatic folgezettel bidirectional links for org-roam.
+- [autoslip-noter](https://github.com/MooersLab/autoslip-noter) Connect org-noter to autoslip-roam.
+- [autoslip-howm](https://github.com/MooersLab/autoslip-howm) Automatic folgezettel bidirectional links for howm.
+- [bidirectional-folgezettel-obsidian](https://github.com/MooersLab/bidirectional-folgezettel-obsidian) Obsidian plugin that links notes by their folgezettel addresses.
+- [bidirectional-folgezettel](https://github.com/MooersLab/bidirectional-folgezettel) TypeScript translation of the org-roam folgezettel tools for Obsidian.
+- [folgezettel-tools](https://github.com/MooersLab/folgezettel-tools) Maintain folgezettel parent and child links in an Obsidian vault.
+- [sync-my-zettels](https://github.com/MooersLab/sync-my-zettels) Claude plugin that reconciles an Obsidian vault and an org-roam zettelkasten.
 
 
 ## Update History
@@ -941,6 +1060,7 @@ Progress tracking can support momentum and enthusiasm for writing tasks that can
 |Version   | Changes                                                                                                     | Date             |
 |:---------|:------------------------------------------------------------------------------------------------------------|:-----------------|
 | 0.7.3    | Added a highlights subsection to the PyMOL section. Made clarifications to the voice computing section.     | 2024 September 28 |
+| 0.8.0    | Added links to about 80 repositories that were missing from the index, including a new subsection of Emacs packages and a new Zettelkasten section. | 2026 December 20 |
 
 ## Sources of funding
 
