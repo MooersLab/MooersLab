@@ -62,14 +62,14 @@
 ## Introduction
 This site contains the public repositories of the Dr. Blaine Mooers Lab, Department of Biochemistry and Physiology, College of Medicine, University of Oklahoma Health Sciences, Oklahoma City, Oklahoma, USA.
 My lab determines the structures of biological macromolecules and their complexes with drugs, mainly using [X-ray crystallography](https://en.wikipedia.org/wiki/X-ray_crystallography#Biological_macromolecular_crystallography) and sometimes small-angle [ X-ray scattering](https://en.wikipedia.org/wiki/Small-angle_X-ray_scattering), a method that does not require crystals.
-We grow crystals using advanced experimental design methods and collect X-ray diffraction data in-house and frequently at the [Stanford Synchrotron Radiation LightSource](https://www-ssrl.slac.stanford.edu/content/) and sometimes at the four other significant light sources in the US.
+We grow crystals using advanced experimental design methods and collect X-ray diffraction data in-house, often at the [Stanford Synchrotron Radiation LightSource](https://www-ssrl.slac.stanford.edu/content/), and sometimes at four other major light sources in the US.
 We also do structure-based drug design using supercomputers.
 
 We are not computer scientists; we leave the heavy-duty coding to the professionals.
 However, we write code occasionally to help advance our science and others'.
-We have developed software tools to occasionally ease the writing of PyMOL scripts to make molecular images.
+We have developed software tools to make writing PyMOL scripts for creating molecular images easier.
 These tools are available for the top 19 text editors and the Jupyter, Colab, and R Markdown notebooks.
-These text editors can make your work lighter and have many excellent features, but Emacs is our favorite because, thanks to Emacs Lisp, it is the most customizable text editor.
+These text editors can lighten your workload and offer many excellent features, but Emacs is our favorite because, thanks to Emacs Lisp, it is the most customizable text editor.
 However, we caution that one must take a disciplined approach to Emacs because it is a tinker's paradise.
 
 We often use the web service called *Overleaf* to write manuscripts, grant applications, slideshows, posters, and lab notebooks in LaTeX.
@@ -106,7 +106,7 @@ Seventeen repos are forks of other people's repositories.
 Visit the [repositories tab](https://github.com/MooersLab?tab=repositories) to see the complete list of repositories.
 
 In the spring of 2023, I started a [MooersLab](https://codeberg.org/MooersLab) site on Codeberg.
-Codeberg is funded by a foundation and has 13 years of funding.
+Codeberg is funded by a foundation and has been funded for 13 years.
 Some GitHub repositories are mirrored on Codeberg.
 
 If you like a repository, please click on the star in the upper right.
@@ -114,7 +114,7 @@ If you like a repository, please click on the star in the upper right.
 <!--
 (PS: The ultimate text editor for writing prose and code is Emacs.
 All paths through text editors lead to Emacs.
-Some people get stuck all cccccccccccccccccccc long in Vim or NeoVim, which are also great editors.)
+Some people get stuck all so long in Vim or NeoVim, which are also great editors.)
 -->
 
 # Index of repositories
@@ -179,7 +179,7 @@ Tools to support protein and nucleic acid crystallization.
 - [Jupyterlab cctbx snippets](https://github.com/MooersLab/jupyterlabcctbxsnips) CCTBX snippets for JupyterLab with the *jupyterlab-snippets* extension or the jupyterlab-snippets-mutlimenus extension.
 - [Jupyterlab cctbx plus snippets](https://github.com/MooersLab/jupyterlabcctbxsnipsplus) The variant of the *jupyterlabcctbxsnips* library with comments to guide editing of the snippets.
 - [Tagged cctbx snippets](https://github.com/MooersLab/taggedcctbxsnips) The variant for the Elyra-snippet extension for JupyterLab. The snippets have tags in their metadata that you can use to retrieve code snippets.
-- [Tagged cctbx plus snippets](https://github.com/MooersLab/taggedcctbxsnipsplus) The variant for the Elyra-snippet extension for Jupyterlab. The tab stops in a comment block guide editing the live snippet. Snippets have tags in their metadata that can be used to retrieve them.
+- [Tagged cctbx plus snippets](https://github.com/MooersLab/taggedcctbxsnipsplus) The variant for the Elyra-snippet extension for Jupyterlab. The tab stops in a comment block guide editing the live snippet. Snippets have tags in their metadata that you can use to retrieve them.
 - [Colab cctbx snippets](https://github.com/MooersLab/colabcctbxsnips) Colab snippets.
 
 
@@ -188,8 +188,8 @@ Tools to support protein and nucleic acid crystallization.
 - [cctbxsnips-Emacs](https://github.com/MooersLab/cctbxsnips-Emacs) CCTBX snippets for the *yasnippet* snippet system in for Emacs.
 - [cctbxsnips-SublimeText3](https://github.com/MooersLab/cctbxsnips-SublimeText3) CCTBX snippets for Sublime Text 3 (ST3).
 - [cctbxsnips-VSC](https://github.com/MooersLab/cctbxsnips-VSC) CCTBX snippets for Visual Studio Code (VSC).
-- [cctbxsnips-UltiSnips](https://github.com/MooersLab/cctbxsnips-Ultisnips) CCTBX snippets for Vim or NeoVim via UltiSnips plugin.
-- [cctbxsnips-neosnippets](https://github.com/MooersLab/cctbxsnips-neosnippets) CCTBX snippets for Vim or NeoVim via neosnippets plugin.
+- [cctbxsnips-UltiSnips](https://github.com/MooersLab/cctbxsnips-Ultisnips) CCTBX snippets for Vim or NeoVim via the UltiSnips plugin.
+- [cctbxsnips-neosnippets](https://github.com/MooersLab/cctbxsnips-neosnippets) CCTBX snippets for Vim or NeoVim via the neosnippets plugin.
 - [cctbxsnips-Snipmate](https://github.com/MooersLab/cctbxsnips-snipmate) CCTBX snippets for Vim or NeoVim via the snipmate plugin.
 - [cctbxsnips-Atom](https://github.com/MooersLab/cctbxsnips-Atom) CCTBX snippets for Atom. Have the same format required for Pulsar.
 
@@ -207,9 +207,9 @@ Tools to support protein and nucleic acid crystallization.
 
 ## Emacs related
 Today's Emacs is not your grandfather's Emacs.
-The median age of an Emacs user is 32, not 77, as you might expect for a text editing program that is about 40 years old.
-This is due to a very active community of young users centered around several YouTube channels, Emacs Lisp being well-designed for customizing Emacs, an annual international conference (emacsconf), the popularity of org-mode, and a welcoming community of developers.
-Elisp was first used in Emacs 19 in 1985, with the GNU Emacs 19.3, about ten years after the project's start.
+The median age of an Emacs user is 32, not 77, as you might expect for a text editing program that is about 50 years old.
+This is due to a very active community of young users centered around several YouTube channels, Emacs Lisp being well-designed for customizing Emacs, an annual international conference (EmacsConf), the popularity of Org mode, and a welcoming community of developers.
+Elisp was first used in Emacs 19 in 1985, with GNU Emacs 19.3, about ten years after the project's start.
 
 Emacs is single-threaded.
 This is a significant limitation when loading large embedded images.
@@ -217,16 +217,16 @@ The developers have optimized and continue to optimize the part of the codebase 
 
 One group has started a 'lem' project that uses Common Lisp to build a multithreaded text editor similar to Emacs. 
 Unfortunately, `lem` is not user-ready in our experience. 
-Perhaps Emacs users will migrate to `lem` vcccccccv. 
+Perhaps Emacs users will migrate to `lem`. 
 In the meantime, it is worth continuing to use Emacs, knowing that a multithreading alternative is under development.
 
 The Emacs project is open-source and run by several hundred volunteer core developers.
-The project runs by consensus.
+The project is run by consensus.
 There is no succession issue.
 The project's benevolent dictator for life stepped down about 15 years ago.
 After doing so, an explosion of creativity occurred.
 
-According to the [Lindy effect](https://www.sciencedirect.com/science/article/abs/pii/S0378437117305964?via%3Dihub), it is likely that Emacs will remain in use for another 50 years.
+According to the [Lindy effect](https://www.sciencedirect.com/science/article/abs/pii/S0378437117305964?via%3Dihub), Emacs will likely remain in use for another 50 years.
 Exposure to Elisp coding in Emacs leads some to pick up other languages in the Lisp family, including Clojure.
 This, in turn, leads them to understand programming more deeply.
 
@@ -288,7 +288,7 @@ Total mastery is impossible with >5000 packages.
 - [Popup menus of GNU Emacs core commands you want to master](https://github.com/MooersLab/emacs-learning-spiral-hydra)
 - [Configuration for Emacs30 to support structured editing](https://github.com/MooersLab/emacs30venturatreesitterconfig)
 - [Some simple hydras in Codeberg repo](https://codeberg.org/MooersLab/emacs-hydra-examples)
-- [Quizzes about Emacs to improve recall of keybindings](https://github.com/MooersLab/qemacs) Ten minutes boosting your recall on a particular topic can save 10, 100, or 1000 hours of Google searches, especially if you are prone to getting side-tracked in the Google-verse.
+- [Quizzes about Emacs to improve recall of keybindings](https://github.com/MooersLab/qemacs) Ten minutes boosting your recall on a particular topic can save 10, 100, or 1000 hours of Google searches, especially if you are prone to getting sidetracked in the Google-verse.
 - [Emacs keybinding wallpaper](https://github.com/MooersLab/emacs-wallpaper-3) Desktop wallpaper with common Emacs keybindings.
 - [Emacs cheat sheet wallpaper](https://github.com/MooersLab/emacs-cheatsheet-wallpaper-org) Customizable Emacs cheat sheet over a background image, in LaTeX and Org-mode.
 
@@ -302,10 +302,10 @@ You probably just want to copy bits of configuration to integrate into your own 
 - [Compiling Emacs30 on Ventura (macOS 13.2) with tree-sitter](https://github.com/MooersLab/emacs30macos13treesitter). This protocol compiles Emacs from source with tree-sitter support for structured code editing on macOS.
 - [Compiling Emacs30 on Ubuntu22.04 LTS with tree-sitter](https://github.com/MooersLab/emacs30ubuntu22) This protocol compiles Emacs with tree-sitter support on Ubuntu.
 - [crafted-emacs user config](https://github.com/MooersLab/crafted-emacs-config) My user configuration file (config.el) for the crafted-emacs profile. I did install use-package and used it to install several packages. The base profile has the Doom theme, Vertico completion stack, and eglot. I added my org-agenda config and my favorite key bindings. I am currently *luvin* it.
-- [latex-emacs29 configuration](https://github.com/MooersLab/latex-emacs) A configuration file enhancing the use of LaTeX in Gnu Emacs version 29.0.5. Includes org-mode configuration.
-- [latex-emacs28 configuration](https://github.com/MooersLab/latexemacs28) Similar to above but for Gnu Emacs version 28.
-- [latex-emacs30 configuration](https://github.com/MooersLab/latexemacs30) Similar to above but for Gnu Emacs version 30.
-- [scimax user.el](https://github.com/MooersLab/scimaxuserconfig) Scimax is the Emacs configuration that Dr. John Kitchin of Carniege-Mellon University is developing to support reproducible research by scientists with Gnu Emacs. The *user.el* file for Scimax enables Scimax users to add keybindings and packages. I added features from latex-emacs and config.org.
+- [latex-emacs29 configuration](https://github.com/MooersLab/latex-emacs) A configuration file enhancing the use of LaTeX in GNU Emacs version 29.0.5. Includes org-mode configuration.
+- [latex-emacs28 configuration](https://github.com/MooersLab/latexemacs28) Similar to the above but for GNU Emacs version 28.
+- [latex-emacs30 configuration](https://github.com/MooersLab/latexemacs30) Similar to above but for GNU Emacs version 30.
+- [scimax user.el](https://github.com/MooersLab/scimaxuserconfig) Scimax is the Emacs configuration that Dr. John Kitchin of Carniege-Mellon University is developing to support reproducible research by scientists with GNU Emacs. The *user.el* file for Scimax enables Scimax users to add keybindings and packages. I added features from latex-emacs and config.org.
 - [config.org](https://github.com/MooersLab/configorg) My default GNU Emacs version 30 configuration file.
 - [Emacs 32 init file for writing research papers](https://github.com/MooersLab/emacs32-minimal-init) Built on minimal-emacs.d.
 - [Org-mode configuration for the DSW 2024 talk](https://github.com/MooersLab/dsw-2024-org-mode-init) Accompanies the November 2024 Oklahoma Data Science Workshop talk.
@@ -315,7 +315,7 @@ You probably just want to copy bits of configuration to integrate into your own 
 Org-mode blends the best features of Markdown and LaTeX.
 Although you can use Org mode without knowing LaTeX, you don't have to give up any of your LaTeX skills or knowledge to do so.
 You gain powerful tools for navigating the file, rearranging its subtrees, and interfacing with other programs, such as Gnuplot, to generate data plots from tables.
-Org-mode's table editor is reason enough to adopt its use because it makes assembling a table easy.
+Org-mode's table editor is reason enough to adopt it because it makes assembling tables easy.
 For example, you can draft a table in Org mode, drop it into Copilot, and ask it to reformat it in LaTeX.
 
 #### Org-mode templates
@@ -424,7 +424,7 @@ The workbooks automatically generate plots of the results against each factor le
 These workbooks could be adapted to other kinds of experiments.
 
 The OFAT experiments are often used to screen for active factors.
-The active factors can then be used in DSD designs to find the optimal conditions to return large crystals.
+The active factors can then be used in DSD designs to find the optimal conditions for large crystal growth.
 OFAT experiments are inappropriate for this objective because they do not measure interactions between factors.
 Factor interactions are common in protein crystallization.
 
@@ -432,7 +432,7 @@ DSDs are typically limited to three active factors because of their small sample
 Use larger traditional response surface method designs (RSM) if more factors are suspected to be active or if two or more interactions are expected.
 DSD can be thought of as a subset of RSMs.
 Their small size is attractive for protein crystallization, where samples are expensive and scarce.
-The small size of DSD experiments makes replication possible to estimate variance.
+The small size of DSD experiments makes replication possible for variance estimation.
 
 
 - [Vary One-Factor-at-a-Time (OFAT) experimental designs](https://github.com/MooersLab/ofat4xtals)
@@ -487,7 +487,7 @@ However, very few publishers will accept the source files for these markup langu
 You may be able to submit the PDF generated by one of these systems on your first submission.
 However, you will still need to transfer your file's contents to MS Word or LaTeX.
 
-A nice introduction to Typst in October 2024 by Dr. Chase Brown of the University of Central Florida is found [here](https://mediasite.ouhsc.edu/Mediasite/Channel/python/browse/null/most-recent/null/0/null).
+A nice introduction to Typst, written in October 2024 by Dr. Chase Brown of the University of Central Florida, is available [here](https://mediasite.ouhsc.edu/Mediasite/Channel/python/browse/null/most-recent/null/0/null).
 
 
 #### RestructuredText
@@ -594,7 +594,7 @@ Coming soon. Includes Structure-based Drug Design.
 
 ### Links
 - [pymolrc](https://github.com/MooersLab/pymolrc) My pymolrc file.
-- [pymolsnips](https://github.com/MooersLab/pymolsnips) A large collection of PyMOL macro language (pml) code snippets. It contains a link to a webpage with extensive instructions on installing 19 text editors.
+- [pymolsnips](https://github.com/MooersLab/pymolsnips) A large collection of PyMOL macro language (pml) code snippets. It links to a webpage with extensive instructions on installing 19 text editors.
 - [pymolshortcuts](https://github.com/MooersLab/pymolshortcuts) A large collection of functions mapped to aliases or shortcuts. This collection of functions is very useful for non-coders.
 - [pymolshortcuts-manager](https://github.com/MooersLab/pymolshortcuts-manager) PyQt5 plugin for managing, searching, and running the PyMOL shortcuts inside PyMOL.
 - [EasyPyMOL](https://github.com/MooersLab/EasyPyMOL) Support for horizontal scripting in PyMOL.
@@ -642,7 +642,7 @@ Talks at the SSRL/LCLS Users Meeting:
 - [effort-summarize](https://github.com/MooersLab/effort-summarize) Command-line summaries of a SQLite time-tracking database as Org and LaTeX tables.
 - [Writing project Gantt chart](https://github.com/MooersLab/writing-project-gantt-chart-py) Gantt charts for planning writing projects.
 
-## Supercomputing related
+## Supercomputing-related
 High-performance computing (HPC), cluster computing, and cloud computing.
 
 - [Bash functions for Schooner at OSCER](https://github.com/MooersLab/bashFunctions4oscer)
@@ -694,7 +694,7 @@ It uses the browser's built-in Speech-to-text software on your local machine, so
 ### Review of the software that I have used
 
 My sampling of the available software is heavily skewed toward macOS and Google Chrome.
-I have yet to complete a comprehensive survey of the software available for Windows, Linux, and other browsers.
+I have not yet completed a comprehensive survey of the software available for Windows, Linux, and other browsers.
 If you use these systems, the review below will give you a taste of what may be available for these other operating systems.
 
 **Voice Typing** is widely available through Google Docs.
@@ -728,7 +728,7 @@ The **Superwhisper.** **app** for the Mac is interesting.
 It supports dictation in e-mail and elsewhere.
 Its support for custom commands is limited; it still needs to support bulk uploading of text replacements before I am sold.
 You have to pay a subscription fee to access all its features.
-Its features may appeal to people with numerous electronic devices that must be synchronized with their primary computer.
+Its features may appeal to people with numerous electronic devices that must sync with their primary computer.
 
 Macs with a newer Silicon chip have a local LLM that converts your voice to text.
 There are two programs, **Dictation** and **Voice Control**.
@@ -756,19 +756,19 @@ You can give your body and eyes a break from sitting and staring at the computer
 ### Word Counts before (orange) and after (magenta) adopting Voice Computing
 After I started using speech-to-text in mid-August 2023, 
 I saw a threefold increase in the total number of words captured in September and October 2023 compared to June and July 2023.
-I have had the same amount of out-of-town travel during the first two periods.
+I had the same amount of out-of-town travel during the first two periods.
 I did not make a conscious effort to capture more words per day.
 
 <p align="center"><img src="./images/words18.png" alt="HTML5 Icon" style="width:632px;height:244px;"></p>
 
 On the day after Thanksgiving in 2023, I generated almost 12,000 words.
-From that point to just before Christmas, I made a concerted effort to generate at least 5,000 words daily.
+From then until just before Christmas, I made a concerted effort to generate at least 5,000 words daily.
 Then family obligations reduced my daily word generation.
 Nonetheless, I had a five-fold increase in the total word count for November and December 2023.
 
-A three-fold increase is more realistic given the disruptions from experiments, administration, teaching, service, and work-related travel.
+A threefold increase is more realistic given the disruptions from experiments, administration, teaching, service, and work-related travel.
 The slight decrease in word count after the new year 2024 may reflect a shift in my focus toward turning more of my writing into publishable products.
-This decrease may reflect more effort focused on editing text.
+This decrease may reflect more effort spent on editing.
 
 In November-December 2024, I spent 80 hours preparing a talk for the Data Science Workshop and 140 hours preparing an Emacsconf talk.
 This helps explain the decline in word count in November.
@@ -854,9 +854,9 @@ For example, I have a folder of 365 TeX documents for the prior year.
 I could direct it to review each document and clean up the text in response to the prompt above.
 I must go back through the rewritten text to correct errors and misinterpretations.
 
-I also have the chatbot extract to-do items and put these into a list in org-mode.
+I also have the chatbot extract to-do items and put these into a list in Org mode.
 I dictate the term `to-do' to mark the beginning of a task for my to-do list.
-I then copy and paste the list into my daily entry in an org-mode document where I keep my daily plans.
+I then copy and paste the list into my daily entry in an Org mode document where I keep my daily plans.
 
 I broke my lower right leg in two places on September 30, 2025. 
 I sheared the tibia and fibula below the knee and smashed into many parts of the shin bone further down my leg.
@@ -867,7 +867,6 @@ The initial orthopedic surgery wound became infected during the first two weeks.
 They removed the infected tissue in five subsequent operations over the next six weeks.
 Three and a half months after the accident, the metal was removed on January 14 because the incision wound was not closing.
 One thick metal plate was making the skin on my shin too taut.
-
 
 The subsequent surgeries delayed my recovery.
 I was not able to put any weight on my right leg for 10 weeks.
@@ -882,20 +881,20 @@ I have had to take three sets of 3 to 4 antibiotics, each set for six weeks.
 The second set was injected via a PICC line.
 
 Part of the problem was that the painkillers I was taking interfered with my sleep.
-During the first 10 weeks, there were many days when I could get only 2 to 4 hours of sleep.
-Once I could put some weight on my right leg and move around more, the fatigue from doing so forced me to sleep several hours more than I normally do.
+During the first 10 weeks, I had many days when I got only 2 to 4 hours of sleep.
+Once I could put some weight on my right leg and move around more, the fatigue forced me to sleep several hours more than I normally do.
 Receiving medical treatment actually involved a lot more time than I had expected.
 I had weekly doctor's office visits because of the seriousness of my infections, and I had multiple weekly visits from in-home care people.
 One week, I tallied up 50 hours spent on matters related to my injury.
 The recovery process was essentially a full-time job.
 
-You would think that being forced to be sedentary would be a wonderful opportunity to get a lot of writing done.
+You might think being forced to be sedentary would be a great opportunity to get a lot of writing done.
 I had that expectation, but it turned out to be very unrealistic in the presence of serious physical trauma.
 Although I was on extended sick leave, I kept up with many of my professional obligations by reviewing manuscripts and serving on committees via Zoom.
 
 ### What about Mac's Dictation and Voice Control software?
 One alternative is to use Mac's built-in Dictation software.
-The Mac dictation software used to be worse than the alternatives, like Voice In.
+Mac dictation used to be worse than alternatives like Voice In.
 I tried the Mac dictation software again on March 22, 2024,
 The error rate was reduced enough to make it competitive.
 
@@ -940,7 +939,7 @@ Rewriting, data analysis, figure-making, reading the literature, and managing co
 You can try rewriting a small part of a manuscript before a commute by re-reading the part in question immediately before you leave.
 This sounds boring, but exciting new ideas often emerge during this exercise.
 
-Below are links to programming tools to aid the adoption of voice computing.
+Below are links to programming tools to help adopt voice computing.
 
 ### Talon Voice-related
 - [Expand dictated contractions automatically](https://github.com/MooersLab/talon-contractions)
@@ -954,11 +953,11 @@ Below are links to programming tools to aid the adoption of voice computing.
 
 This browser plugin works in Google Chrome and Microsoft Edge.
 It depends on the browser's Speech-to-Text API.
-Interactive sessions with it persist for up to 5 to 10 paragraphs, depending on your activity and speed of dictation.
+Interactive sessions persist for up to 5 to 10 paragraphs, depending on your activity and dictation speed.
 If you pause too long, the software will deactivate after 3 minutes.
 If you dictate too quickly, you will get ahead of the software, which will hang. 
 You might lose text for some of the words you dictated.
-Nonetheless, this software is superior to Mac dictation software, which will only persist for an average of three sentences because it sends the sound waves to a language model located on a remote server.
+Nonetheless, this software is superior to Mac dictation software, which only lasts for an average of three sentences because it sends sound waves to a language model on a remote server.
 
 \url{https://github.com/MooersLab/MooersLab/assets/15176203/0b543abf-aa3e-4dc9-acb4-e98283e6b4f3}
 
@@ -1003,8 +1002,8 @@ Nonetheless, this software is superior to Mac dictation software, which will onl
 
 
 ### Serenade
-This is a standalone application that supports speech-to-commands and speech-to-code.
-It depends on the presence of an internet connection because it uses remote servers to convert sound waves into text and commands.
+This standalone application supports speech-to-commands and speech-to-code.
+It requires an internet connection because it uses remote servers to convert sound waves into text and commands.
 Serenade runs in web browsers, in the terminal, and at command prompts.
 It is more versatile than Voice In Plus but less versatile than Talon Voice.
 It may be a good bridge between Voice In Plus and Talon Voice.
@@ -1029,7 +1028,7 @@ I have given three talks on this topic: two at the regional level and one at the
 
 ## Writing productivity tools
 These programming tools are designed to support greater writing productivity.
-There are three elements: progress tracking, LaTeX support for manuscript writing, and a writing log.
+They include progress tracking, LaTeX support for manuscript writing, and a writing log.
 The last is very helpful for organizing and managing a writing project.
 It is analogous to a project-specific laboratory notebook.
 
@@ -1061,9 +1060,9 @@ It is analogous to a project-specific laboratory notebook.
 - [Writing log template in Org-mode](https://github.com/MooersLab/writingLogTemplateInOrg) Has all of the features of the LaTeX variant. Favored by many Emacs users. Org-mode is a powerful analog of Markdown that can interpret LaTeX code blocks. If you are a LaTeX user, you can view org-mode as LaTeX with extensions that ease table assembly, support time management via org-agenda, support knowledge management via org-roam, and support interactive computing. 
 - [Writing log template in typst](https://github.com/MooersLab/writing-log-typst) Typst is a new alternative to LaTeX. It is built on Rust and instantly compiles small documents like this writing log.
 - [Writing log template in reStructuredText](https://github.com/MooersLab/writing-log-rst) reStructuredText is used by programmers for documentation.
-- [Writing log template in Markdown](https://github.com/MooersLab/writing-log-md) Markdown variant. Rendered to PDF by most good text editors.
-- [Writing log template in ODT](https://github.com/MooersLab/writing-log-odt) ODT can be read by Open Office, LibreOffice, and MS Word.
-- [Writing log template in DOCX for MS Word](https://github.com/MooersLab/writing-log-docx) MS Word variant--the least suitable format for this task, in my opinion.
+- [Writing log template in Markdown](https://github.com/MooersLab/writing-log-md) Markdown variant. Most good text editors render it to PDF.
+- [Writing log template in ODT](https://github.com/MooersLab/writing-log-odt) ODT can be read by OpenOffice, LibreOffice, and MS Word.
+- [Writing log template in DOCX for MS Word](https://github.com/MooersLab/writing-log-docx) MS Word variant—the least suitable format for this task, in my opinion.
 - [Modular writing project log with BibTeX in Org-mode](https://github.com/MooersLab/modular-writing-project-log-bibtex-org-mode)
 - [Modular writing project log with BibLaTeX in Org-mode](https://github.com/MooersLab/modular-writing-project-log-org-mode-biblatex)
 - [Modular writing project log with BibLaTeX in Typst](https://github.com/MooersLab/modular-writing-project-log-biblatex-typst)
@@ -1075,8 +1074,8 @@ Progress tracking can support momentum and enthusiasm for writing tasks that can
 
 - [Autogenerated GitHub-style calendar-based heatmap of time spent writing](https://github.com/MooersLab/writing-time-spent-heatmap)
 - [Track writing progress in 2024 and 2025](https://github.com/MooersLab/writing-progress-2024-25) Enables tracking effort on separate projects and generates plots of cumulative effort across projects in bar plots. Updating the records at the end of the day takes only several minutes. Required tracking start and stop times, 
-- [TimeSpent](https://github.com/MooersLab/timeSpent) Hourly time tracking by project with Google Sheets. This is useful for making monthly time reports and learning how much various writing projects take. It requires updating every several hours throughout the day. Updating the record can be painful if you fall behind by a day or more. Only some people have the discipline to do time-tracking. If you cannot do it, you are "regressing towards the mean" as Sir Francis Galton would say.
-- [Writing contract template](https://github.com/MooersLab/writingContract) This contract is in Microsoft Word, Markdown, LaTeX, and org-mode. This accountability system works only if your partner is similarly committed to daily writing. I had a good run of four years with one person from out of state. I would consider doing this again.
+- [TimeSpent](https://github.com/MooersLab/timeSpent) Hourly time tracking by project with Google Sheets. This is useful for making monthly time reports and learning how much various writing projects take. It requires updating every several hours throughout the day. Updating the record can be painful if you fall behind by a day or more. Only some people have the discipline to track their time. If you cannot do it, you are "regressing towards the mean," as Sir Francis Galton would say.
+- [Writing contract template](https://github.com/MooersLab/writingContract) This contract is in Microsoft Word, Markdown, LaTeX, and Org-mode. This accountability system works only if your partner is similarly committed to daily writing. I had a good run of four years with one person from out of state. I would consider doing this again.
 - [writing-habit](https://github.com/MooersLab/writing-habit) Track and compare planned versus actual academic writing effort.
 - [writing-habit-el](https://github.com/MooersLab/writing-habit-el) The Emacs version of writing-habit.
 - [Split-box heatmap of writing time](https://github.com/MooersLab/writing-time-splitbox-heatmap) Heatmap that sums effort across writing projects.
