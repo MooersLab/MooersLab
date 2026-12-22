@@ -342,7 +342,7 @@ See the LaTeX section for more repositories.
 The more I am exposed to other Emacs community members, the more I appreciate how little I know about Emacs. 
 The growing disease of expertise tends to inhibit sharing knowledge with beginners.
 Advanced beginners tend to give talks that are more accessible to beginners because they tend to assume less prior knowledge.
-As an advanced beginner, I find the pressure of assembling a talk an effective way of forcing myself to master new material.
+As an advanced beginner, I find that the pressure of assembling a talk forces me to master new material.
 
 - [emacsconf 2021 talk about rendering molecular graphics with PyMOL in org literate programming files](https://emacsconf.org/2021/talks/molecular/) Video and comments.
 - [EmacsATX Meetup Talk, 4 May 2022: functional programming in Emacs lisp](https://github.com/MooersLab/EmacsATX4May2022) Slides.
@@ -352,7 +352,8 @@ As an advanced beginner, I find the pressure of assembling a talk an effective w
 - [emacsconf 2023 talk about using voice-computing with Emacs to enhance productivity](https://emacsconf.org/2023/talks/voice/) Video, transcript, and comments.
 - [DSW November 2024: A Science Writing Workflow in Org Mode: slides and link to talk](https://github.com/MooersLab/DSW24-org-mode-slides)
 - [emacsconf 2024 talk about managing science writing metadata](https://emacsconf.org/2024/talks/project/)
-- [emacsconf 2026 talk about developing an antifragile writing habit](https://emacsconf.org/2026/talks/writing/)
+- I had to abort my 2025 talk because I was bedridden with an infected broken leg.
+- [emacsconf 2026 talk about developing an antifragile writing habit](https://emacsconf.org/2026/talks/writing/) [YouTube Version of Talk](https://www.youtube.com/watch?v=XhwCwrvIPqA&t=8s) [Q&A on YouTube](https://www.youtube.com/watch?v=9fzAaOrSnbE)
 
 ### Voice computing for Emacs
 - [Voice-In library for Emacs](https://github.com/MooersLab/emacs-voice-in)
